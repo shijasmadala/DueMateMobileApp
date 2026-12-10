@@ -8,6 +8,7 @@ import com.duemate.core.navigation.AppRoute
 import com.duemate.presentation.auth.login.LoginScreen
 import com.duemate.presentation.auth.register.RegisterScreen
 import com.duemate.presentation.dashboard.DashboardScreen
+import com.duemate.presentation.landing.LandingScreen
 import com.duemate.presentation.splash.SplashScreen
 
 @Composable
@@ -20,8 +21,8 @@ fun DueMateNavHost() {
     ) {
         composable<AppRoute.Splash> {
             SplashScreen(
-                onNavigateToLogin = {
-                    navController.navigate(AppRoute.Login) {
+                onNavigateToLanding = {
+                    navController.navigate(AppRoute.Landing) {
                         popUpTo(AppRoute.Splash) { inclusive = true }
                     }
                 },
@@ -30,6 +31,12 @@ fun DueMateNavHost() {
                         popUpTo(AppRoute.Splash) { inclusive = true }
                     }
                 },
+            )
+        }
+        composable<AppRoute.Landing> {
+            LandingScreen(
+                onSignIn = { navController.navigate(AppRoute.Login) },
+                onGetStarted = { navController.navigate(AppRoute.Register) },
             )
         }
         composable<AppRoute.Login> {

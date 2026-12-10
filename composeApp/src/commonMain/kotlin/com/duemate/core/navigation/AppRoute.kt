@@ -8,6 +8,9 @@ sealed interface AppRoute {
     data object Splash : AppRoute
 
     @Serializable
+    data object Landing : AppRoute
+
+    @Serializable
     data object Login : AppRoute
 
     @Serializable

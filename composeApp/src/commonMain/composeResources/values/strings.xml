@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DueMate</string>
+    <string name="splash_tagline">Bills, subscriptions &amp; documents in sync.</string>
+    <string name="splash_footer">Personal Finance &amp; Smart Reminders</string>
+    <string name="landing_sign_in">Sign in</string>
+    <string name="landing_headline">Never miss a bill\nor renewal again</string>
+    <string name="landing_subtitle">Track recurring subscriptions, monthly utility bills, and document expiry dates in one calm, organized place.</string>
+    <string name="landing_feature_subscriptions">Subscriptions</string>
+    <string name="landing_feature_bills">Monthly bills</string>
+    <string name="landing_feature_documents">Docs &amp; policies</string>
+    <string name="landing_get_started">Get Started  →</string>
+    <string name="landing_have_account">Already have an account?</string>
+    <string name="landing_log_in">Log in</string>
+</resources>
